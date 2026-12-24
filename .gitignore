@@ -1,0 +1,52 @@
+# ---------- Private data (important) ----------
+private-data/
+real-statements/
+*.private.csv
+# Ignore every CSV except the fake sample data
+*.csv
+!sample-data/*.csv
+!demo-data/*.csv
+
+# ---------- Secrets and config ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+application-local.properties
+application-local.yml
+
+# ---------- Java / Maven ----------
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+hs_err_pid*
+
+# ---------- Node / React / Vite ----------
+node_modules/
+dist/
+build/
+coverage/
+*.log
+npm-debug.log*
+.vite/
+*.tsbuildinfo
+
+# ---------- Docker ----------
+docker-compose.override.yml
+postgres-data/
+
+# ---------- IDEs ----------
+.idea/
+*.iml
+.vscode/
+!.vscode/extensions.json
+.classpath
+.project
+.settings/
+
+# ---------- OS files ----------
+.DS_Store
+Thumbs.db
